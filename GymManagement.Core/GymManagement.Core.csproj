@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GymManagement.Data\GymManagement.Data.csproj" />
+    <ProjectReference Include="..\GymManagement.Infurstracture\GymManagement.Infrastructure.csproj" />
+    <ProjectReference Include="..\GymManagement.Services\GymManagement.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.2.0" />
+    <PackageReference Include="AWSSDK.Core" Version="4.0.101" />
+    <PackageReference Include="MediatR" Version="14.2.0" />
+    <PackageReference Include="Microsoft.TestPlatform.ObjectModel" Version="18.8.1" />
+  </ItemGroup>
+
+</Project>

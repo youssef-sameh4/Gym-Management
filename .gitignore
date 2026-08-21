@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# Rider
+.idea/
+
+# User secrets
+appsettings.Development.json
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store

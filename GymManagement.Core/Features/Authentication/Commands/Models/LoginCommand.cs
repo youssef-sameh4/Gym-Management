@@ -1,0 +1,22 @@
+﻿using GymManagement.Core.Bases;
+using MediatR;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace GymManagement.Core.Features.Authentication.Commands.Models
+{
+    public class LoginCommand:IRequest<Response<string>>
+    {
+        public LoginCommand(string email, string password)
+        {
+            Email = email;
+            Password = password;
+        }
+
+        public string Email { get; set; }
+        public string Password { get; set; }
+    }
+}
